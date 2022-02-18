@@ -1,7 +1,7 @@
 # Normativa del proyecto
 
 * Para el Proyecto Final de Ciclo es obligatorio realizar lo que se indica en los siguientes apartados:
-  - **Aplicación para dispositivos móviles**. Se puede elegir entre dos tecnologías: se puede implementar mediante **Android nativo** o bien, se puede hacer una **aplicación híbrida con Ionic** (y generar la apk para Android). Si se elige la primera opción, los requisitos mínimos están en [Programación Android](https://github.com/IESCampanillas/proyectos-dam-2020/wiki/Programaci%C3%B3n-Android), mientras que si se escoge la segunda opción, los requisitos están en [Aplicaciones híbridas con Ionic](https://github.com/IESCampanillas/proyectos-dam-2021/wiki/Aplicaciones-h%C3%ADbridas-con-Ionic-(ofic.-Acceso-a-Datos)).
+  - **Aplicación Web**. Se debe desarrollar y desplegar una aplicación web donde se demuestren todos los conocimientos adquiridos a lo largo de los dos cursos.
   - **Landing page de la aplicación realizada**. Los requisitos se detallan en la página del módulo [Desarrollo de Interfaces](https://github.com/IESCampanillas/proyectos-dam-2021/wiki/Desarrollo-de-Interfaces)
   - La aplicación debe contar con una **parte de administración o gestión** a la que solo se puede acceder mediante el rol correspondiente. Por ejemplo, si la aplicación móvil que se hace es un planificador de bodas, debe haber también una parte de administración para poder gestionar el contenido: banquetes, regalos, etc. Esta parte de gestión se puede realizar con tecnología web, mediante aplicación de escritorio o incluso con tecnología móvil. Si se realiza en Angular, se tendrá en cuenta positivamente para la nota como se indica en la página de [Horas de Libre Configuración](https://github.com/IESCampanillas/proyectos-dam-2021/wiki/Horas-de-Libre-Configuraci%C3%B3n).
   - Se deben cubrir **los requisitos que se piden en el módulo [Sistemas de Gestión Empresarial](https://github.com/IESCampanillas/proyectos-dam-2021/wiki/Sistemas-de-Gesti%C3%B3n-Empresarial)**.
@@ -10,7 +10,6 @@
   * Título
   * Descripción
   * Breve tutorial de uso de la aplicación con capturas de pantalla.
-  * APK
   * Presentación en formato PDF.
   * Enlace a la aplicación en caso de que ésta se encuentre publicada en alguna plataforma.
   * Bibliografía utilizada (manuales, enlaces a documentación, tutoriales, etc.).
@@ -18,15 +17,12 @@
 
 
 # Anteproyecto
-Se deberá presentar obligatoriamente un anteproyecto antes del día **6 de abril** donde se especifique, en términos generales, los objetivos del proyecto, temática, título, tecnología utilizada (Android|Ionic), mockup, etc. El proyecto no deberá comenzarse hasta obtener el visto bueno del equipo docente de 2DAM al anteproyecto presentado, para el cual deberán tenerse los siguientes aspectos:
+Se deberá presentar obligatoriamente un anteproyecto antes del día **4 de abril** donde se especifique, en términos generales, los objetivos del proyecto, temática, título, tecnología utilizada tanto en el Back-End como en el Front-end, etc. El proyecto no deberá comenzarse hasta obtener el visto bueno del equipo docente de 2DAW al anteproyecto presentado, para el cual deberán tenerse los siguientes aspectos:
 
-* Se deberá crear un repositorio y enlazarlo (en orden alfabético) al índice general de proyectos de 2DAM de este curso.
+* Se deberá crear un repositorio y enlazarlo (en orden alfabético) al índice general de proyectos de 2DAW de este curso.
 
-* Debe haber un **mínimo 6 proyectos en Android nativo** y un **mínimo de 6 proyectos en Ionic**. Si hay conflicto, desempata la fecha y hora del último commit realizado en el índice de proyectos.
 
-* El que así lo desee, puede hacer las dos aplicaciones (nativa e híbrida), pero ambas deben cumplir los requisitos mínimos. Igualmente, si se desea, se pueden utilizar otras tecnologías para el desarrollo del proyecto, siempre que se también se presente una aplicación en Android o Ionic que cumplan los requisitos mínimos.
-
-* En el README de dicho repositorio se especificará la temática, tecnología, objetivos, mockup, etc.
+* En el README de dicho repositorio se especificará la temática, tecnología, objetivos, etc.
 
 
 # Otros aspectos a tener en cuenta
