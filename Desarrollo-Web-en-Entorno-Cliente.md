@@ -1,4 +1,4 @@
-<a href="https://developer.android.com/docs" target="_blank"><img src="https://desarrolloweb.com/storage/manual_images/wCaMdLa5dJ7Bc9bbN09BdUqoAizYX51f9PXcwTlY.png" width="240px"></a>
+<a href="https://www.w3schools.com/js/default.asp" target="_blank"><img src="https://desarrolloweb.com/storage/manual_images/wCaMdLa5dJ7Bc9bbN09BdUqoAizYX51f9PXcwTlY.png" width="240px"></a>
 ***
 
 ## Requisitos funcionales
