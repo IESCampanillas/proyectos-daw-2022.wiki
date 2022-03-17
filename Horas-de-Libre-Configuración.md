@@ -14,3 +14,6 @@ Por mi parte se valorarán los tres aspectos siguientes:
 3.- Realizar la exposición en inglés.
     Si el alumn@ se cansa, siempre podrá expresarse en español, con la idea de volver a expresarse en inglés nada más tenga la oportunidad.
 
+En todo momento podréis contar conmigo para ayudaros a encontrar la traducción que mejor se ajuste.
+Pero la idea es que vengáis con una idea clara y no que me uséis como un mero diccionario o traductor.
+
