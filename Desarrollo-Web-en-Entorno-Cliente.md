@@ -1,4 +1,4 @@
-<a href="https://developer.android.com/docs" target="_blank"><img src="https://asesoriasredesycomputadores.com/wp-content/uploads/2016/06/android-logo.png" width="240px"></a>
+<a href="https://developer.android.com/docs" target="_blank"><img src="https://javascript.info/" width="240px"></a>
 ***
 
 ## Requisitos funcionales
