@@ -1,4 +1,4 @@
-<a href="https://developer.android.com/docs" target="_blank"><img src="https://javascript.info/" width="240px"></a>
+<a href="https://developer.android.com/docs" target="_blank"><img src="https://images.app.goo.gl/8qQwVGXHeeyF13G16" width="240px"></a>
 ***
 
 ## Requisitos funcionales
