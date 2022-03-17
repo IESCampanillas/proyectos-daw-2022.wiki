@@ -15,10 +15,10 @@ En el apartado de JavaScript, concretamente su version EcmaScript 6, hemos visto
 - JQuery para facilitar el código,  y no menos importante
 - Representación gráfica con la librería Chart.js
 
-Requerimientos mínimos:
+# Requerimientos mínimos:
 - Librería JQuery, para simplificar la tarea de programar en JavaScript y añadir interactividad al sitio web.
 - La técnica Ajax para permitir un diseño asíncrono del sitio web.
-Requerimientos añadidos:
+# Requerimientos añadidos:
 - Si en el sitio web existe la función de eliminar, mover, intercambiar, etc... objetos, hacer uso de una implementación 'drag and drop'
 - Si en el sitio web existe la necesidad de representar datos mediante gráficas, hacer uso de la librería 'Chart.js'
 
