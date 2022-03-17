@@ -1,4 +1,4 @@
-<a href="https://developer.android.com/docs" target="_blank"><img src="https://images.app.goo.gl/8qQwVGXHeeyF13G16" width="240px"></a>
+<a href="https://developer.android.com/docs" target="_blank"><img src="https://img2.freepng.es/20180623/vq/kisspng-d3-js-javascript-tag-cloud-html-bi-color-package-design-5b2ec6cc6458e6.321760821529792204411.jpg" width="240px"></a>
 ***
 
 ## Requisitos funcionales
