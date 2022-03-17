@@ -1,7 +1,7 @@
 <a href="https://www.w3schools.com/js/default.asp" target="_blank"><img src="https://desarrolloweb.com/storage/manual_images/wCaMdLa5dJ7Bc9bbN09BdUqoAizYX51f9PXcwTlY.png" width="100" height="100" alt = "Enlace a materiales JavaScript" /></a>
 ***
 
-## Requisitos funcionales
+## Visto en clase
 
 En el apartado de JavaScript, concretamente su version EcmaScript 6, hemos visto cosas interesantes, tales como:
 - Separación del código .js de .html
