@@ -3,6 +3,7 @@
 
 ## Requisitos funcionales
 Por mi parte se valorarán los tres aspectos siguientes:
+
 1.- Traducir las diferentes interfaces del sitio, permitiendo que el usuario cambie entre idiomas.
     Los idiomas mínimos contemplados serán: español e inglés.
     El alumn@ podrá añadir tantos como se desee.
