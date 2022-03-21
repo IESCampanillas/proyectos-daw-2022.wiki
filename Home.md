@@ -29,9 +29,6 @@ Se deberá presentar obligatoriamente un anteproyecto antes del día **4 de abri
 
 * Se valorará positivamente la claridad, estructuración, eficiencia y comentarios del código.
 
-* Durante el período de realización del proyecto se realizará un checkpoint en fecha aún por determinar. 
-
-* La fecha de entrega de proyectos se publicará próximamente.
 
 * Cada exposición tendrá una duración de 10 minutos, de los cuales 5 serán para preguntas por parte del profesorado.
 
