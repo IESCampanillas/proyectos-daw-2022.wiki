@@ -28,7 +28,6 @@ Antes del **viernes, 13 de mayo**, los alumnos que estén desarrollando su proye
 
 * Código actualizado.
 * Histórico de cambios, bibliografía, etc., en el `README.md`
-* APK de la aplicación.
 * Vídeo explicativo, de no más de 5 minutos, donde se comente qué características de la aplicación se han desarrollado hasta la fecha, y qué queda por completar.
 
 # Otros aspectos a tener en cuenta
