@@ -10,6 +10,7 @@ Los criterios mínimos para el proyecto integrado en el módulo “Desarrollo de
 Crear una Landing Page para el proyecto como presentación del proyecto o descripción de la aplicación con los siguientes requisitos:  
 
 ##DISEÑO
+
 Crear un prototipo en Figma con las siguientes características:
 
 * Seleccionar un color dominante asociado a esa temática.
