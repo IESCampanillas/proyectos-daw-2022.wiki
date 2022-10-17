@@ -9,13 +9,25 @@ Los criterios mínimos para el proyecto integrado en el módulo “Desarrollo de
 
 Crear una Landing Page para el proyecto como presentación del proyecto o descripción de la aplicación con los siguientes requisitos:  
 
+##DISEÑO
+Crear un prototipo en Figma con las siguientes características:
+
+* Seleccionar un color dominante asociado a esa temática.
+* Crea una paleta de colores con el color dominante seleccionado. La paleta podrá ser monocromática, análoga o complementaria.
+* Selecciona una fuente para el prototipo. Explica la elección de esa fuente.
+* Crea una combinación armónica con otra fuente, aplicando diversos pesos en la jerarquía visual.
+* Seleccionar dos colores para la fuente y background, calculando el contraste entre ellos según el estándar WCAG 2. 
+* Aplicar varios ejemplos en vuestra composición de “Equilibrio visual y tensión compositiva”. Explica la elección de esos elementos y qué significado aporta.
+* El prototipo será diseñado para una resolución de 1920 x 1080, utilizando una rejilla de 12 columnas y para una resolución móvil 360 x 640.
+
+
 ## CSS3
 
-* Utilizar la hoja de estilos CSS3 para dar formato a la interfaz, no se podrá utilizar ningún tipo de Framework tipo Bootstrap, Materialize, UIKit...
+* Utilizar CSS3 para dar formato a la interfaz, no se podrá utilizar ningún tipo de Framework tipo Bootstrap, Materialize, UIKit...
 
 * El diseño de la interfaz deberá ser “Responsive” utilizando Media Queries, FlexBox y Grid layout.
 
-* Utilizar el preprocesador SASS para estructurar los archivos css en un único main.css (main.scss ) con @import a los demás scss (colores, cabecera, pie, cuerpo…). 
+* Utilizar el preprocesador SASS para estructurar los archivos css en un único main.css (main.scss ) con @import a los demás scss (colores, cabecera, pie, cuerpo…). Utilizar la metodología BEM para la descripción de los selectores, variables...
 
 ## HTML5
 
