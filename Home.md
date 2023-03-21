@@ -24,7 +24,7 @@ Se deberá presentar obligatoriamente un anteproyecto antes del día **4 de abri
 
 # Revisión (checkpoint)
 
-Antes del **viernes, 13 de mayo**, los alumnos que estén desarrollando su proyecto final de ciclo, deberán subir obligatoriamente a GITHUB una primera versión funcional del proyecto, además de:
+Antes del **viernes, 12 de mayo**, los alumnos que estén desarrollando su proyecto final de ciclo, deberán subir obligatoriamente a GITHUB una primera versión funcional del proyecto, además de:
 
 * Código actualizado.
 * Histórico de cambios, bibliografía, etc., en el `README.md`
